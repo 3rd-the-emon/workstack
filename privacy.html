@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プライバシーポリシー | WorkStack</title>
+<link rel="icon" href="workstack.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="workstack.png" alt="">WorkStack</a><a href="./">アプリの紹介</a></header>
+<main><article>
+<p class="tag">WorkStack　/　Windows 11</p>
+<h1>プライバシーポリシー</h1>
+<p>WorkStack は、利用者の PC で予定と作業実績を管理する Windows アプリです。Google カレンダーとの連携は任意です。手入力や CSV の取り込みだけで利用する場合、Google アカウントへのアクセスは求めません。</p>
+<section><h2>Google から取得する情報と利用目的</h2>
+<p>連携を選んだとき、WorkStack はブラウザーで Google の認可画面を開き、次の閲覧権限を求めます。Google のパスワードを WorkStack が受け取ることはありません。</p>
+<ul>
+<li><strong>カレンダー情報の閲覧</strong>　メインカレンダーの ID（メールアドレスの場合があります）を取得し、接続先の表示と、アカウントごとの同期データの識別に使います。</li>
+<li><strong>予定の閲覧</strong>　許可の対象には複数のカレンダーが含まれますが、アプリが読み込むのはメインカレンダーです。件名、開始・終了日時、場所、説明、公開範囲、予定の状態、予定や繰り返しの識別情報を取得します。予定の表示、変更・削除の反映、重複の防止、作業時間の記録、通知に使います。</li>
+</ul>
+<p>同期対象は PC の日付を基準に過去30日から先90日までです。認証情報と同期位置を保持し、初回接続後も選択したタイミングで更新します。同期の間隔や起動時の同期は「連携・同期の設定」で変更できます。</p>
+</section>
+<section><h2>外部への送信と第三者への提供</h2>
+<p>WorkStack は Google の認証サービスとカレンダー API に直接接続します。Google カレンダーへの書き込みは行いません。予定や作業実績を開発者のサーバーに送信したり、第三者に提供・販売したりする機能はありません。Google から得た情報を広告、利用者のプロファイリング、汎用 AI モデルの学習には使用しません。</p>
+<p>Google API から受け取った情報の利用と他のアプリへの転送は、使用制限（Limited Use）を含む<a href="https://developers.google.com/terms/api-services-user-data-policy?hl=ja">Google API サービスのユーザーデータ ポリシー</a>に従います。</p>
+</section>
+<section><h2>保存場所・安全管理・保存期間</h2>
+<p>Google との通信には HTTPS を使用します。アクセストークンはメモリ上で扱い、再接続に使う更新トークンは Windows のユーザー単位の保護機能（DPAPI）で保護して保存します。</p>
+<p>予定、実績、カレンダー ID、同期位置などは PC 内のデータベース <code>%LOCALAPPDATA%&#92;WorkStack&#92;Resident.db</code> に保存します。アプリは予定や実績を含むデータベース全体を暗号化しません。PC へのアクセス権やバックアップの保管先にご注意ください。通知や画面共有で予定名が見えることがあります。</p>
+<p>同期範囲を過ぎた記録は自動消去されません。同期で更新・削除される予定を除き、利用者が削除するまで保持します。接続を解除しても、取り込み済みの予定と記録済みの実績は残ります。</p></section>
+<section><h2>連携を解除する・データを削除する</h2>
+<ol>
+<li>「設定」→「Google カレンダー」→「連携・同期の設定」→「接続を解除」で、この PC の接続情報と同期位置を消去し、同期を停止します。Google 側の許可は<a href="https://myaccount.google.com/connections">Google アカウントの接続管理</a>で WorkStack を選んで取り消せます。</li>
+<li>取り込んだ予定や実績は、各日付の一覧からごみ箱アイコンで個別に削除できます。予定の削除後も実績は別に残り、同じ予定の再取り込みを防ぐために識別情報が残る場合があります。Google 側の予定は削除されません。</li>
+<li>識別情報を含む全記録を消去する場合は、連携を解除し、通知領域からアプリを終了した後に上記のデータベースとそのバックアップを削除してください。旧版からの移行時に作成された <code>Resident.before-0.7.db</code> なども確認してください。手入力した予定、実績、設定も失われます。</li>
+</ol></section>
+<section><h2>このサイトとお問い合わせ</h2>
+<p>この案内サイトは GitHub Pages で配信されます。閲覧時の通信情報の扱いは<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーに関する声明</a>をご参照ください。このサイトで Google アカウントの認証や予定の収集は行いません。</p>
+<p>アプリやデータの取り扱いについては、Google の同意画面に表示される WorkStack のサポート連絡先またはアプリの配布元へお問い合わせください。パスワード・認証情報や予定の内容は送らないでください。</p>
+</section>
+</article></main>
+<footer><b>WorkStack</b><a href="./">アプリの紹介に戻る</a></footer>
+</body>
+</html>

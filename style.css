@@ -1,0 +1,35 @@
+:root{font-family:"Segoe UI","Yu Gothic UI","Hiragino Sans",sans-serif;color:#092f46;background:#f6fafb;line-height:1.85;--brand:#006b68;--rule:#d8e6ea}
+*{box-sizing:border-box}
+body,h1,h2,p,ol,ul{margin:0}
+a{color:var(--brand);text-underline-offset:4px}
+a:hover{color:#002d43}
+a:focus-visible{outline:3px solid #009e99;outline-offset:5px}
+header,main,footer{width:min(1080px,89%);margin:auto}
+header,footer,.brand,.split{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{padding:24px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.brand{justify-content:start;gap:10px;font-size:23px;font-weight:700;text-decoration:none;color:#022f4a;letter-spacing:-.6px}
+.brand img{width:38px;height:38px}
+.split{padding:80px 0;gap:6%}
+.intro{flex:1}
+.tag{font-size:13px;font-weight:700;color:var(--brand);letter-spacing:.09em}
+h1{font-size:clamp(33px,4vw,50px);letter-spacing:-.04em;line-height:1.36;margin:15px 0 22px;text-wrap:balance}
+h2{font-size:23px;line-height:1.5;margin-bottom:12px}
+p,li{color:#344f61}
+p+p{margin-top:.85em}
+.demo{width:42%;background:#032e46;color:white;padding:30px 32px;border-radius:20px;box-shadow:0 16px 46px #06355020}
+.demo strong{display:block;padding-bottom:16px}
+.demo div{display:grid;grid-template-columns:55px 1fr auto;align-items:center;padding:14px 0;gap:10px;border-top:1px solid #ffffff29;font-size:15px}
+.demo time,.demo small{color:#b6d5df;font-variant-numeric:tabular-nums}
+.demo .now,.now time,.now small{color:#6ef7c5;font-weight:700}
+.demo i{height:7px;display:block;background:#396078;border-radius:8px;overflow:hidden;margin-top:10px}
+.demo i:after{content:"";display:block;height:100%;width:68%;background:#59f7c0}
+section{border-top:1px solid var(--rule);padding:32px 0}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:8%}
+ol,ul{padding-left:1.45em}
+li+li{margin-top:.55em}
+article{max-width:760px;margin:54px auto}
+article h1{font-size:clamp(26px,4vw,40px)}
+article section:first-of-type{margin-top:36px}
+code{font-size:14px;overflow-wrap:anywhere;background:#e6f0f3;padding:2px 5px;border-radius:4px}
+footer{margin-top:36px;border-top:1px solid var(--rule);padding:24px 0 36px;font-size:14px;flex-wrap:wrap}
+@media(max-width:780px){.split,.details{display:block}.split{padding:42px 0}.demo{width:100%;margin-top:32px;padding:22px}.details>div+div{margin-top:30px}header{gap:8px;font-size:12px}.brand{font-size:19px;gap:6px}.brand img{width:30px;height:30px}.demo div{font-size:14px;grid-template-columns:46px 1fr auto;gap:6px}article{margin:36px auto}h2{font-size:20px}}
